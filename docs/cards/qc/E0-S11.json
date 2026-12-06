@@ -1,0 +1,109 @@
+{
+  "row": "E0-S11",
+  "card": "docs/cards/E0-S11.md",
+  "cardSha": "00dd0ef6191763a6",
+  "inputs": {
+    "card": "00dd0ef6191763a6",
+    "page": "cb5fc146fc884600",
+    "rules": "c1a7854c21d10fb4",
+    "words": "e44cac24c412b8d0"
+  },
+  "checkedAt": "2026-12-06T21:51:32Z",
+  "origins": [
+    "e-c8fe26"
+  ],
+  "by": "card_qc.py (console judge)",
+  "words": [
+    {
+      "said": "Yes: build the ledger and ticket board on 2x the price set before work",
+      "where": "2026-11-26",
+      "status": "met",
+      "how": "Board shows EXAMPLE-1 priced $10 with $20 credit (2x) and states price is set before work."
+    },
+    {
+      "said": "You know, this nectar thing, we need to revive because I really need it, you know? … It's not me sending one command and getting one response. … And what it is, it's hundreds of AIs waking up each with a function and working in synchrony on a data graph, on a knowledge graph. … Maybe we should call it a knowledge graph or something like that. … And each knowledge graph is a little bit different, and therefore each UX is a little bit different. … But fundamentally, they're all wheels, you know? … They're all wheels, and the principle is the same. … By the way, you could fire all of these guys and everything would remain in your repo. … What you need is open source, okay? … Why not?",
+      "where": "e-c8fe26: the note this row came from",
+      "origin": "e-c8fe26",
+      "status": "elsewhere",
+      "how": "His voice note is about a knowledge graph of many AIs and open source, not the ticket board."
+    }
+  ],
+  "visual": {
+    "pass": false,
+    "problems": [
+      "evidence opens on text, not a diagram: http://vps3.taild81fbb.ts.net:8974/board/#EXAMPLE-1: at 390 px the screen shows 116 words and no picture; at 1280 px the screen shows 201 words and no picture (point the link at a diagram, or draw one there)"
+    ],
+    "breaches": [],
+    "summary": "Both widths show the ticket board with the worked ticket, no sideways overflow; the punchline box leads and the sequence is drawn as boxes with arrows at 1280 px."
+  },
+  "pass": false,
+  "held": [
+    "failed the visual check: evidence opens on text, not a diagram: http://vps3.taild81fbb.ts.net:8974/board/#EXAMPLE-1: at 390 px the screen shows 116 words and no picture; at 1280 px the screen shows 201 words and no picture (point the link at a diagram, or draw one there)"
+  ],
+  "reader": {
+    "asked": "Asks Jordi whether this ticket board is the one builders should pick work from, answered with yes or no.",
+    "ambiguous": ""
+  },
+  "clicks": {
+    "dead": null,
+    "end": "a page to read",
+    "page": "cb5fc146fc884600",
+    "walkedAt": "2026-12-06T21:51:32Z",
+    "steps": [
+      {
+        "n": 1,
+        "what": "open the card's link",
+        "url": "http://vps3.taild81fbb.ts.net:8974/board/#EXAMPLE-1",
+        "result": "opened"
+      },
+      {
+        "n": 2,
+        "what": "open the link 'Nectary units'",
+        "url": "http://vps3.taild81fbb.ts.net:8974/",
+        "result": "answered 200"
+      },
+      {
+        "n": 3,
+        "what": "open the link 'builder credit'",
+        "url": "http://vps3.taild81fbb.ts.net:8974/credit.html",
+        "result": "answered 200"
+      },
+      {
+        "n": 4,
+        "what": "open the link 'tickets.json'",
+        "url": "http://vps3.taild81fbb.ts.net:8974/board/tickets.json",
+        "result": "answered 200"
+      },
+      {
+        "n": 5,
+        "what": "open the link 'The full ticket'",
+        "url": "https://github.com/nectary-dev/nectary/blob/main/tickets/EXAMPLE-1.md",
+        "result": "answered 200 (another site)"
+      },
+      {
+        "n": 6,
+        "what": "open the link 'tickets/'",
+        "url": "https://github.com/nectary-dev/nectary/blob/main/tickets/",
+        "result": "answered 200 (another site)"
+      },
+      {
+        "n": 7,
+        "what": "open the link 'docs/ticket-template.md'",
+        "url": "https://github.com/nectary-dev/nectary/blob/main/docs/ticket-template.md",
+        "result": "answered 200 (another site)"
+      }
+    ]
+  },
+  "shots": [
+    {
+      "width": 390,
+      "url": "http://vps3.taild81fbb.ts.net:8974/board/#EXAMPLE-1",
+      "file": "E0-S11-390.webp"
+    },
+    {
+      "width": 1280,
+      "url": "http://vps3.taild81fbb.ts.net:8974/board/#EXAMPLE-1",
+      "file": "E0-S11-1280.webp"
+    }
+  ]
+}
