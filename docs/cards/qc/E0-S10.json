@@ -6,30 +6,50 @@
     "card": "e41212428eda9c57",
     "page": "0fd48c4441507b59",
     "rules": "c1a7854c21d10fb4",
-    "words": "1eaf66c1510c1a67"
+    "words": "e44cac24c412b8d0"
   },
-  "checkedAt": "2026-11-26T00:26:20Z",
+  "checkedAt": "2026-12-07T14:12:19Z",
+  "origins": [
+    "e-c8fe26"
+  ],
   "by": "card_qc.py (console judge)",
   "words": [
     {
       "said": "Yes: build the ledger and ticket board on 2x the price set before work",
       "where": "2026-11-26",
       "status": "met",
-      "how": "Evidence page states the 2x rule in the punchline, shows a worked $10 ticket credited $20, and highlights the Credit 2x step."
+      "how": "Evidence page states 2x the fixed price in the punchline, shows a worked $10 ticket credited $20, and a Tickets priced before work table with 2x."
+    },
+    {
+      "said": "You know, this nectar thing, we need to revive because I really need it, you know? … It's not me sending one command and getting one response. … And what it is, it's hundreds of AIs waking up each with a function and working in synchrony on a data graph, on a knowledge graph. … Maybe we should call it a knowledge graph or something like that. … And each knowledge graph is a little bit different, and therefore each UX is a little bit different. … But fundamentally, they're all wheels, you know? … They're all wheels, and the principle is the same. … By the way, you could fire all of these guys and everything would remain in your repo. … What you need is open source, okay? … Why not?",
+      "where": "e-c8fe26: the note this row came from",
+      "origin": "e-c8fe26",
+      "status": "elsewhere",
+      "how": "His note is about reviving Nectar as a knowledge graph of AI wheels, not about builder credit."
     }
   ],
   "visual": {
-    "pass": true,
-    "problems": [],
+    "pass": false,
+    "problems": [
+      "evidence opens on text, not a diagram: http://vps3.taild81fbb.ts.net:8974/credit.html#credit: at 1280 px the screen shows 205 words and its biggest picture covers 6% of it (point the link at a diagram, or draw one there)"
+    ],
     "breaches": [],
-    "summary": "Phone view opens with the punchline box and a vertical step stack that is readable; the 1280 view is clean with a single accent. Only minor clipping in phone tables."
+    "summary": "At 390 px the punchline and the 2x sequence fit, but two tables are clipped at the right edge; at 1280 px the page is clean and the sequence sits in one line with arrows.",
+    "notes": [
+      "at 390 px: Tables run past the box edge: the Tickets table's last column header (Multiple) is cut off, and the Hoster room table's Left and In line columns are clipped at the right edge. (rule 4)"
+    ]
   },
-  "pass": true,
-  "held": [],
+  "pass": false,
+  "held": [
+    "asks what he already said: \"Yes: build the ledger and ticket board on 2x the price set before work\": act on his words, show it done, and ask only what is still open",
+    "failed the visual check: evidence opens on text, not a diagram: http://vps3.taild81fbb.ts.net:8974/credit.html#credit: at 1280 px the screen shows 205 words and its biggest picture covers 6% of it (point the link at a diagram, or draw one there)"
+  ],
+  "asksBack": "Yes: build the ledger and ticket board on 2x the price set before work",
   "reader": {
-    "asked": "Decide whether builders should be paid by the credit rule of twice the ticket's fixed price set before work, and approve building the ticket board on it.",
+    "asked": "The card asks you to confirm that builders should be paid by the 2x fixed-price credit rule, with the recommended yes.",
     "ambiguous": ""
   },
+  "textFirstMeasured": true,
   "clicks": {
     "dead": null,
     "end": "a page to read",
