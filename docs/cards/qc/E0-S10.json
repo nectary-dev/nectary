@@ -6,50 +6,47 @@
     "card": "e41212428eda9c57",
     "page": "0fd48c4441507b59",
     "rules": "c1a7854c21d10fb4",
-    "words": "e44cac24c412b8d0"
+    "words": "1eaf66c1510c1a67"
   },
-  "checkedAt": "2026-12-07T14:12:19Z",
-  "origins": [
-    "e-c8fe26"
-  ],
+  "checkedAt": "2026-12-15T21:29:19Z",
+  "origins": [],
   "by": "card_qc.py (console judge)",
   "words": [
     {
       "said": "Yes: build the ledger and ticket board on 2x the price set before work",
       "where": "2026-11-26",
       "status": "met",
-      "how": "Evidence page states 2x the fixed price in the punchline, shows a worked $10 ticket credited $20, and a Tickets priced before work table with 2x."
-    },
-    {
-      "said": "You know, this nectar thing, we need to revive because I really need it, you know? … It's not me sending one command and getting one response. … And what it is, it's hundreds of AIs waking up each with a function and working in synchrony on a data graph, on a knowledge graph. … Maybe we should call it a knowledge graph or something like that. … And each knowledge graph is a little bit different, and therefore each UX is a little bit different. … But fundamentally, they're all wheels, you know? … They're all wheels, and the principle is the same. … By the way, you could fire all of these guys and everything would remain in your repo. … What you need is open source, okay? … Why not?",
-      "where": "e-c8fe26: the note this row came from",
-      "origin": "e-c8fe26",
-      "status": "elsewhere",
-      "how": "His note is about reviving Nectar as a knowledge graph of AI wheels, not about builder credit."
+      "how": "Punchline states 2x the price fixed before work; worked $10 ticket credited $20, ledger checks pass. Ticket board is the named follow-up E0-S11."
     }
   ],
   "visual": {
     "pass": false,
     "problems": [
+      "at 390 px: The Tickets priced and Hoster room tables run past the right edge. The 'Multiple' and 'Left' columns and the note text are cut off, with no scroll cue. (rule 4)",
       "evidence opens on text, not a diagram: http://vps3.taild81fbb.ts.net:8974/credit.html#credit: at 1280 px the screen shows 205 words and its biggest picture covers 6% of it (point the link at a diagram, or draw one there)"
     ],
-    "breaches": [],
-    "summary": "At 390 px the punchline and the 2x sequence fit, but two tables are clipped at the right edge; at 1280 px the page is clean and the sequence sits in one line with arrows.",
-    "notes": [
-      "at 390 px: Tables run past the box edge: the Tickets table's last column header (Multiple) is cut off, and the Hoster room table's Left and In line columns are clipped at the right edge. (rule 4)"
-    ]
+    "breaches": [
+      {
+        "rule": 4,
+        "width": 390,
+        "what": "The Tickets priced and Hoster room tables run past the right edge. The 'Multiple' and 'Left' columns and the note text are cut off, with no scroll cue."
+      }
+    ],
+    "summary": "Builder credit page with a punchline, a five-step flow (Priced, Accepted, Credit 2x, Spent, Honoured), a green check line and ledger tables. It is clean at 1280 px; at 390 px two tables are cut off."
   },
   "pass": false,
   "held": [
     "asks what he already said: \"Yes: build the ledger and ticket board on 2x the price set before work\": act on his words, show it done, and ask only what is still open",
-    "failed the visual check: evidence opens on text, not a diagram: http://vps3.taild81fbb.ts.net:8974/credit.html#credit: at 1280 px the screen shows 205 words and its biggest picture covers 6% of it (point the link at a diagram, or draw one there)"
+    "failed the visual check: at 390 px: The Tickets priced and Hoster room tables run past the right edge. The 'Multiple' and 'Left' columns and the note text are cut off, with no scroll cue. (rule 4); evidence opens on text, not a diagram: http://vps3.taild81fbb.ts.net:8974/credit.html#credit: at 1280 px the screen shows 205 words and its biggest picture covers 6% of it (point the link at a diagram, or draw one there)",
+    "card needs rewriting: a check question's Yes keeps going: the card asks a check (\"Is this the credit rule you want builders paid by?\") and its Yes names new work (\"Yes: build the ticket board on it\"), so the button reads Keeps going. A Yes to a check means done: make its Yes only confirm and park the next steps, or ask the decision (\"Do we …?\") instead"
   ],
   "asksBack": "Yes: build the ledger and ticket board on 2x the price set before work",
   "reader": {
-    "asked": "The card asks you to confirm that builders should be paid by the 2x fixed-price credit rule, with the recommended yes.",
+    "asked": "Confirm that builders should be paid by this credit rule (2x the ticket's fixed price) so the ticket board can be built on it.",
     "ambiguous": ""
   },
   "textFirstMeasured": true,
+  "linkMatchMeasured": true,
   "clicks": {
     "dead": null,
     "end": "a page to read",
@@ -99,5 +96,27 @@
       "url": "http://vps3.taild81fbb.ts.net:8974/credit.html#credit",
       "file": "E0-S10-1280.webp"
     }
-  ]
+  ],
+  "packaged": true,
+  "live": {
+    "checkedAt": "2026-12-15T21:29:26Z",
+    "by": "judge",
+    "urls": [
+      {
+        "url": "http://vps3.taild81fbb.ts.net:8974/credit.html#credit",
+        "status": 200
+      }
+    ],
+    "words": [
+      {
+        "said": "Yes: build the ledger and ticket board on 2x the price set before work",
+        "where": "2026-11-26",
+        "status": "met",
+        "how": "Page shows a credit ledger at 2x the fixed price set before work, with a priced-tickets board; the $10 ticket yields $20 credit."
+      }
+    ],
+    "pass": true,
+    "held": [],
+    "inputs": "d16b0526ab586bab"
+  }
 }
